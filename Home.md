@@ -1,0 +1,1 @@
+Welcome to the arma3-coop-persistent-campaign wiki!
